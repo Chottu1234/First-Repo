@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        MD Obaidullah | Portfolio
+    </title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            MD OBAIDULLAH
+        </div>
+
+        <ul class="nav-links">
+
+            <li>
+                <a href="#home">
+                    Home
+                </a>
+            </li>
+
+            <li>
+                <a href="#about">
+                    About
+                </a>
+            </li>
+
+            <li>
+                <a href="#experience">
+                    Experience
+                </a>
+            </li>
+
+            <li>
+                <a href="#skills">
+                    Skills
+                </a>
+            </li>
+
+            <li>
+                <a href="#projects">
+                    Projects
+                </a>
+            </li>
+
+            <li>
+                <a href="#achievements">
+                    Achievements
+                </a>
+            </li>
+
+            <li>
+                <a href="#contact">
+                    Contact
+                </a>
+            </li>
+
+        </ul>
+
+        <button id="themeBtn">
+            🌙
+        </button>
+
+    </nav>
+
+</header>
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section id="home"
+         class="hero">
+
+    <div class="hero-content">
+
+        <h1>
+            Hi, I'm
+            <span>
+                MD Obaidullah
+            </span>
+        </h1>
+
+        <h2 id="typing">
+            Business Analyst
+        </h2>
+
+        <p>
+
+            Business Analyst at Dhurin with experience in
+            Data Analytics, Credit Risk Modeling,
+            Python Automation, SQL, Power BI,
+            and Frontend Development.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#projects"
+               class="btn">
+
+                View Projects
+
+            </a>
+
+            <a href="#contact"
+               class="btn secondary-btn">
+
+                Contact Me
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section id="about">
+
+    <h2 class="section-title">
+
+        About Me
+
+    </h2>
+
+    <div class="about-card">
+
+        <p>
+
+            I am currently working as a
+            Business Analyst at Dhurin.
+
+            My experience includes
+            Credit Risk Scorecard Validation,
+            Python Automation,
+            SQL Analytics,
+            Power BI Dashboards,
+            and Data Visualization.
+
+            Alongside analytics,
+            I am actively learning
+            Frontend Development using
+            HTML, CSS, JavaScript and React.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     EXPERIENCE
+========================= -->
+
+<section id="experience">
+
+    <h2 class="section-title">
+
+        Experience
+
+    </h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <h3>
+                Business Analyst
+            </h3>
+
+            <span>
+                Jan 2026 - Present
+            </span>
+
+            <p>
+                Dhurin, Noida
+            </p>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <h3>
+                Data Analytics Intern
+            </h3>
+
+            <span>
+                Jul 2025 - Dec 2025
+            </span>
+
+            <p>
+                Dhurin, Noida
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     SKILLS
+========================= -->
+
+<section id="skills">
+
+    <h2 class="section-title">
+
+        Skills
+
+    </h2>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            Python
+        </div>
+
+        <div class="skill-card">
+            SQL
+        </div>
+
+        <div class="skill-card">
+            Pandas
+        </div>
+
+        <div class="skill-card">
+            NumPy
+        </div>
+
+        <div class="skill-card">
+            Power BI
+        </div>
+
+        <div class="skill-card">
+            Azure
+        </div>
+
+        <div class="skill-card">
+            HTML
+        </div>
+
+        <div class="skill-card">
+            CSS
+        </div>
+
+        <div class="skill-card">
+            JavaScript
+        </div>
+
+        <div class="skill-card">
+            React
+        </div>
+
+        <div class="skill-card">
+            Git
+        </div>
+
+        <div class="skill-card">
+            GitHub
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     PROJECTS
+========================= -->
+
+<section id="projects">
+
+    <h2 class="section-title">
+
+        Featured Projects
+
+    </h2>
+
+    <div class="projects-grid">
+
+        <div class="project-card"
+             onclick="openModal('project1')">
+
+            <h3>
+
+                Automated Excel
+                Processing System
+
+            </h3>
+
+            <p>
+
+                Python • Pandas
+
+            </p>
+
+        </div>
+
+        <div class="project-card"
+             onclick="openModal('project2')">
+
+            <h3>
+
+                Credit Risk
+                Scorecard Validation
+
+            </h3>
+
+            <p>
+
+                Python • Excel
+
+            </p>
+
+        </div>
+
+        <div class="project-card"
+             onclick="openModal('project3')">
+
+            <h3>
+
+                CASA Liability
+                Analytics
+
+            </h3>
+
+            <p>
+
+                SQL • Power BI
+
+            </p>
+
+        </div>
+
+        <div class="project-card"
+             onclick="openModal('project4')">
+
+            <h3>
+
+                Netflix Data Analysis
+
+            </h3>
+
+            <p>
+
+                SQL • Pandas
+
+            </p>
+
+        </div>
+
+        <div class="project-card"
+             onclick="openModal('project5')">
+
+            <h3>
+
+                Power BI Dashboard
+
+            </h3>
+
+            <p>
+
+                Power BI
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     ACHIEVEMENTS
+========================= -->
+
+<section id="achievements">
+
+    <h2 class="section-title">
+
+        Achievements
+
+    </h2>
+
+    <div class="achievement-grid">
+
+        <div class="achievement-card">
+
+            Top 1% in
+            JEE Advanced 2021
+
+        </div>
+
+        <div class="achievement-card">
+
+            2nd Position
+            Circuistics Competition
+
+        </div>
+
+        <div class="achievement-card">
+
+            Placement Coordinator
+            Jadavpur University
+
+        </div>
+
+        <div class="achievement-card">
+
+            Treasurer
+            Convolution 9.0
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section id="contact">
+
+    <h2 class="section-title">
+
+        Contact Me
+
+    </h2>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            placeholder="Your Name"
+            id="name">
+
+        <input
+            type="email"
+            placeholder="Your Email"
+            id="email">
+
+        <textarea
+            rows="6"
+            placeholder="Message"
+            id="message"></textarea>
+
+        <button
+            type="submit"
+            class="btn">
+
+            Send Message
+
+        </button>
+
+    </form>
+
+</section>
+
+<!-- =========================
+     MODAL
+========================= -->
+
+<div id="projectModal"
+     class="modal">
+
+    <div class="modal-content">
+
+        <span class="close"
+              onclick="closeModal()">
+
+            &times;
+
+        </span>
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDescription"></p>
+
+    </div>
+
+</div>
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+    <h3>
+        MD Obaidullah
+    </h3>
+
+    <p>
+        Business Analyst |
+        Data Analyst |
+        Frontend Developer
+    </p>
+
+</footer>
+
+<button id="scrollTopBtn">
+    ↑
+</button>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
